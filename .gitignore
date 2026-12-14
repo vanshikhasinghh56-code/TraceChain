@@ -1,0 +1,94 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# TraceChain GitHub upload exclusions
+*.zip
+*.bak
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+
+# Local logs and generated files
+tracechain_run_log.txt
+firestore-debug.log
+
+# Local submission copies and APKs
+/submission/source/
+/submission/apk/
+
+# Android signing credentials
+android/key.properties
+
+# Temporary and backup folders
+/backup_admin_audit_20261207_204348/
+/firebase_backup/
+/report_verify_temp/
+/temp_apk_check/
+
+# Extracted duplicate submission packages
+/TraceChain-Documentation-Submission/
+/TraceChain-Report-Verification/
+
+# Old backup files
+README.before-phase7.md
+analysis_options_before_backup_exclude.yaml
+
+# Project-specific source backups
+*.backup
+*.before*
+*_backup.dart
+*_backup.txt
+*_backup_*
+main_dart_backup*
+/android/local.properties
+
+# Old admin analytics backup
+/lib/main_before_admin_analytics_20261206_151022.dart

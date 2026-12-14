@@ -1,0 +1,41 @@
+﻿{
+    "flutter":  {
+                    "platforms":  {
+                                      "android":  {
+                                                      "default":  {
+                                                                      "projectId":  "tracechain-54a91",
+                                                                      "appId":  "1:928967957946:android:4e2e34227a0363621cd183",
+                                                                      "fileOutput":  "android/app/google-services.json"
+                                                                  }
+                                                  },
+                                      "dart":  {
+                                                   "lib/firebase_options.dart":  {
+                                                                                     "projectId":  "tracechain-54a91",
+                                                                                     "configurations":  {
+                                                                                                            "android":  "1:928967957946:android:4e2e34227a0363621cd183",
+                                                                                                            "ios":  "1:928967957946:ios:c579c8949d22df771cd183",
+                                                                                                            "macos":  "1:928967957946:ios:c579c8949d22df771cd183",
+                                                                                                            "web":  "1:928967957946:web:384d00e07a793dc71cd183",
+                                                                                                            "windows":  "1:928967957946:web:a8edf1c47646fe4b1cd183"
+                                                                                                        }
+                                                                                 }
+                                               }
+                                  }
+                },
+    "firestore":  {
+                      "rules":  "firestore.rules"
+                  },
+    "emulators":  {
+                      "auth":  {
+                                   "port":  9099,
+                                   "host":  "0.0.0.0"
+                               },
+                      "firestore":  {
+                                        "port":  8080,
+                                        "host":  "0.0.0.0"
+                                    },
+                      "ui":  {
+                                 "enabled":  false
+                             }
+                  }
+}
